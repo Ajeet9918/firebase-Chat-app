@@ -11,7 +11,7 @@ import {
     setDoc
 } from "firebase/firestore";
 import { db } from "./firebase";
-import "./login.css";
+import "./Login.css";
 
 const auth = getAuth(app);
 
