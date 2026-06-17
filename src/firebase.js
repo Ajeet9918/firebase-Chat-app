@@ -3,12 +3,27 @@ import { getAuth,GoogleAuthProvider } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDeEk1-8Bb6W62sXbnhx51AQ3_k_9KQT8w",
-  authDomain: "chat-app-dad5e.firebaseapp.com",
-  projectId: "chat-app-dad5e",
-  storageBucket: "chat-app-dad5e.firebasestorage.app",
-  messagingSenderId: "698157410995",
-  appId: "1:698157410995:web:9e123f66d90c6502c81ec6"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+
+  authDomain:
+    import.meta.env
+      .VITE_FIREBASE_AUTH_DOMAIN,
+
+  projectId:
+    import.meta.env
+      .VITE_FIREBASE_PROJECT_ID,
+
+  storageBucket:
+    import.meta.env
+      .VITE_FIREBASE_STORAGE_BUCKET,
+
+  messagingSenderId:
+    import.meta.env
+      .VITE_FIREBASE_MESSAGING_SENDER_ID,
+
+  appId:
+    import.meta.env
+      .VITE_FIREBASE_APP_ID,
 };
 const app = initializeApp(firebaseConfig);
 
